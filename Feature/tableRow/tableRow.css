@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+.table-container {
+    display: flex;
+    flex-direction: column;
+    min-width: 600px;
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 150px 200px 1fr 150px;
+    border-bottom: 1px solid rgba(200, 200, 200, 1);
+    background: rgba(255, 255, 255, 1);
+    transition: background 0.2s ease;
+}
+
+.table-row:hover {
+    background: rgba(245, 248, 255, 1);
+}
+
+.table-row:nth-child(even) {
+    background: rgba(249, 249, 249, 1);
+}
+
+.table-row:nth-child(even):hover {
+    background: rgba(245, 248, 255, 1);
+}
+
+.table-cell {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    border-right: 1px solid rgba(220, 220, 220, 1);
+}
+
+.table-cell:last-child {
+    border-right: none;
+}
+
+.table-cell:first-child {
+    font-weight: 600;
+    color: rgba(80, 80, 80, 1);
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .table-row {
+        grid-template-columns: 60px 100px 1fr 100px;
+    }
+    
+    .table-cell {
+        padding: 0.5rem 0.5rem;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .table-row {
+        grid-template-columns: 50px 90px 1fr 90px;
+    }
+    
+    .table-cell {
+        padding: 0.4rem 0.3rem;
+        font-size: 0.75rem;
+    }
+}

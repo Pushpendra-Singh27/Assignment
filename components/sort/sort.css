@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+.sort-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin-left: 0.25rem;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+}
+
+.sort-arrows {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0;
+    line-height: 0.5;
+}
+
+.arrow {
+    font-size: 0.6rem;
+    color: rgba(150, 150, 150, 0.5);
+    transition: color 0.2s ease;
+}
+
+.arrow.active {
+    color: rgba(59, 130, 246, 1);
+}
+
+.sort-button:hover .arrow {
+    color: rgba(100, 100, 100, 0.8);
+}
+
+.sort-button:hover .arrow.active {
+    color: rgba(59, 130, 246, 1);
+}
