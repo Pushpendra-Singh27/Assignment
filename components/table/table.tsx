@@ -30,7 +30,6 @@ export default function Table({ expenses }: TableProps) {
             return { column, order: "asc" };
         });
     };
-
     const sortedExpenses = useMemo(() => {
         if (!sortConfig.order) return expenses;
 
